@@ -1,5 +1,8 @@
 #Contribution Guidelines
 
+** Note: This is an example written for another project which I was part of and does not relate to this repository **
+
+
 As we are all listed as collaborators in this project, we all have the ability to push directly to master, as well  as merge any pull requests from other branches. However, it is important that we all avoid this to reduce possible merge conflicts. The following document sets out a few guidelines which should help in this regard. It also covers some basic git command line usage. These tasks can also be done from within most IDE's and by various git clients, however I will not cover that here.
 
 ##Cloning the repository
